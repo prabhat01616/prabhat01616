@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Prabhat Prasad
 
-### 💻 Frontend Developer | 🌱 Learning DevOps | 🇮🇳 India
+### 🌱 Learning DevOps | 💻 Frontend Developer  | 🇮🇳 India
 
 I enjoy building projects, exploring new technologies, and improving my development skills. I'm currently strengthening my frontend fundamentals while learning DevOps and cloud technologies.
 
