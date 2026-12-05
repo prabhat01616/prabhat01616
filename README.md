@@ -6,7 +6,7 @@ I enjoy building projects, exploring new technologies, and improving my developm
 
 - 🔭 Currently exploring: **Web Development & DevOps**
 - 🌱 Learning: **GitHub, Linux, Docker, AWS, CI/CD & DevOps**
-- 💬 Ask me about: **HTML, CSS , JavaScript & GitHub**
+- 💬 Ask me about: **HTML, CSS , JavaScript , GitHub & Docker**
 - 🎯 Goal: Build useful projects and become a skilled developer and operator
 - 🎮 Fun fact: I'm a gamer as well as a wanderer!
 - 📫 Email: **prabhatprasad01616@gmail.com**
